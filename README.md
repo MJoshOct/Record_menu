@@ -1,9 +1,12 @@
 # Record_menu
 A shell script on Arch-based distribution using Fuzzel (menu interface) with obs-cli and other open-source tools to handle screenshot capture and screen recording from one keyboard-driven launcher
 
-## Important
-This script was built for and tested on a Wayland compositor (Hyprland/Sway).
-It relies on Wayland-native tools (grim, slurp, wf-recorder) and will not work under X11.
+## Compatibility
+Built and tested on Hyprland. Should work on other wlroots-based compositors 
+(Sway, River, Wayfire) with full functionality. Window-specific screenshots 
+require Hyprland or Sway specifically (uses hyprctl/swaymsg). 
+Not expected to work on GNOME or KDE Plasma (Wayland) due to their lack of 
+wlr-screencopy protocol support — grim/slurp/wf-recorder rely on it.
 
 ## Dependencies
 - fuzzel
